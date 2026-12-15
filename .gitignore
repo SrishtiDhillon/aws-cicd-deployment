@@ -1,0 +1,15 @@
+# Python virtual environment & cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment variables & AWS credentials/keys
+.env
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
